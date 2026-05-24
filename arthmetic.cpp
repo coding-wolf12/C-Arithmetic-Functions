@@ -1,5 +1,7 @@
 #include <iostream>
 using namespace std;
+
+
 // Arithmetic Operation 1 :
 int sum(int a, int b)
 {
@@ -298,19 +300,5 @@ void strongNum(int n)
 }
 int main()
 {
-    // cout << factorial(5);
-    // MinOfTwo(8, 5);
-    // cout << sumOfDigit(413);
-    // checkPrime(2);
-    // sumofNumDivByN(5, 45);
-    // nCr(10, 5);
-    // printPrime(23);
-    // cout << reverseNum(134);
-    // cout << sumofcubeofdig(153) << endl;
-    // armstrong(2000);
-    // perfectNum(6);
-    // countSum(4568);
-    strongNum(145);
-
     return 0;
 }
